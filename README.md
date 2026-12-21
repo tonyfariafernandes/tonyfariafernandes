@@ -13,9 +13,8 @@ Today I rebuild, host and maintain WordPress sites for small businesses, craftsp
 
 #### Plugins
 
-- **WP API Content Manager**: import and sync content from REST APIs, with visual field mapping, pagination, scheduled imports and Block Bindings.
-- **A lightweight SEO plugin**: meta title, description and robots per post, robots.txt and a few clean-ups, nothing more.
-- **Utils**: content duplication, sanitized SVG uploads, code injection, IndexNow, revisions control and e-mail obfuscation.
+- **[Sobre SEO](https://github.com/tonyfariafernandes/sobre-seo)**: lightweight SEO, nothing more. Title, description and robots per content, sharing tags, structured data, robots.txt, IndexNow and an import from Yoast SEO and Rank Math, without any script.
+- **[Sobre Utilities](https://github.com/tonyfariafernandes/sobre-utilities)**: small utilities, nothing more. Content duplication, sanitized SVG uploads, code injection, IndexNow, revisions control and e-mail obfuscation.
 
 #### Talk
 
