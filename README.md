@@ -15,6 +15,7 @@ Today I rebuild, host and maintain WordPress sites for small businesses, craftsp
 
 - **[Sobre SEO](https://github.com/tonyfariafernandes/sobre-seo)**: lightweight SEO, nothing more. Title, description and robots per content, sharing tags, structured data, robots.txt, IndexNow and an import from Yoast SEO and Rank Math, without any script.
 - **[Sobre Utilities](https://github.com/tonyfariafernandes/sobre-utilities)**: small utilities, nothing more. Content duplication, sanitized SVG uploads, code injection, IndexNow, revisions control and e-mail obfuscation.
+- **[Sobre API Content](https://github.com/tonyfariafernandes/sobre-api-content)**: import content from any JSON API (Airtable, REST…) into WordPress posts, with native custom fields for Block Bindings.
 
 #### Talk
 
